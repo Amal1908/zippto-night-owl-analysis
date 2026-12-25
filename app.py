@@ -17,7 +17,7 @@ st.set_page_config(
     layout="wide"
 )
 
-DB_PATH = Path(__file__).resolve().parents[1] / "zippto_analysis.db"
+DB_PATH = Path(__file__).resolve().parent / "zippto_analysis.db"
 
 st.markdown("""
 <style>
